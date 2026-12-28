@@ -1,0 +1,41 @@
+[general]
+show_cheatsheet = false
+
+[environment]
+EDITOR = "nvim"
+PROTON_ENABLE_WAYLAND = "1"
+XCURSOR_SIZE = "24"
+QT_QPA_PLATFORMTHEME= "gtk3"
+
+[colors]
+shadow = "#00FFFFAA"
+
+[colors.border]
+focused = "#FFFFFF"
+
+[appearance]
+prefer_no_csd = true
+border_width = 2
+outer_border_width = 0
+corner_radius = 10
+
+[appearance.shadow]
+enabled = false
+softness = 0
+offset_x = 5
+offset_y = 5
+
+[appearance.blur]
+enabled = true
+passes = 3
+radius = 5
+noise = 0.0
+brightness = 0.9
+contrast = 0.9
+saturation = 1.1
+optimized = false
+
+[hot_corners.top_left]
+enabled = true
+delay_ms = 500
+action = "overview-toggle"

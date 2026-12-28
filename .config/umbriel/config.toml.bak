@@ -1,0 +1,7 @@
+[include]
+files = ["settings.toml", "input.toml", "layout.toml", "keybinds.toml", "rules.toml", "autostart.toml"]
+
+[include.optional]
+files = ["outputs.toml"]
+
+
